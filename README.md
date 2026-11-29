@@ -10,8 +10,6 @@ GitHub: <a href="https://github.com/BananaOfficial"><picture> <img alt="" src="h
 
 Modrinth: <a href="https://modrinth.com/user/BananaOfficial"><picture> <img alt="" src="https://modrinth.com/favicon-32x32.png" width="16" align="absmiddle"/></picture>/user/BananaOfficial</a>
 
-Want more info? <a href="https://bananaofficial.github.io"> Click here </a>
-
 Check out <a href="https://github.com/RequestTimeout"><img align="absbottom" src="https://github.com/RequestTimeout.png" width="22" height="22" alt=""/>
 Request Timeout</a> for more projects.
 
